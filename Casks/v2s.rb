@@ -1,6 +1,6 @@
 cask "v2s" do
-  version "0.3.42"
-  sha256 "9caa8cd6e20babfc26fbd9a92dbb4c7ed7a1a1e8e052cef93a45b07252aedbdf"
+  version "0.3.43"
+  sha256 "30d691f5c46c85585586446b5b86bc201a4a375330912bdd308bced3e145418f"
 
   url "https://github.com/franklioxygen/v2s/releases/download/v#{version}/v2s-#{version}.app.zip"
   name "v2s"
